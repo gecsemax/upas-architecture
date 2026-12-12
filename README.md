@@ -42,4 +42,27 @@ UPAS v2.1 is an open architectural blueprint and specification proposal, not a d
 
 - Several referenced building blocks (`BBS`, `Blind BBS`, `BBS pseudonyms`, `JWP modular BBS`, `ECDSA PoP`, `Sigma protocols`, `Fiat-Shamir`, `Digital Credentials API`, and `DBSC`) are still drafts (with near-term draft expirations and version-alignment checks noted in §1 and §13).
 - §13 documents open problems, including formal composition and cost measurement of `π_bridge` and sub-proofs, hiding nonce point `K` against a subverted secure element, a software-only profile, rogue-issuer minting prevention, `Z3` key-rotation MPC/verification-share procedures, legal assessment of log erasure/tombstones, multi-nationality deduplication, public log batch metadata, range-proof constructions, accumulator reduction tightness, EUDI/HSM cryptographic acceptance, Apple platform support, draft alignment, witness distribution sizing, operational funding models, and recovery UX.
-- Out-of-band account rental/coercion, multi-citizenship Sybil exposure, compromised endpoints/OS, and reset/renewal edge cases are bounded rather than
+- Out-of-band account rental/coercion, multi-citizenship Sybil exposure, compromised endpoints/OS, and reset/renewal edge cases are bounded rather than eliminated and tracked in §6–§7 and §14.
+
+Feedback, critique, and review from the cryptography, identity, and systems security community are welcome. Please open an issue or write to `ietf@blackanalytica.com`.
+
+## Changelog
+
+- **v2.1 (December 2026):** Supersedes `v1.8` and incorporates `v1.9` and `v2.0` revisions; targets `upas-profile-2` and `upas/v2/` tags; binds signer entropy `e` to `(z, gen, C_0)` after commitment verification; adds per-state anchor profiles, `D-1` / per-device revocation / catastrophic reset / dispute & rebinding rules, `π_bridge` over Tom-256, `Z6` witness zone and C2SP transparency log, 26-hour revocation latency bound, Apple/OpenID4VP fallback rules, DBSC coverage notes, two-phase PQC migration (§11), GDPR/eIDAS 2.0 mapping (§12), open problems (§13), validation plan (§14), and registration considerations (§15).
+- **v1.9 & v2.0 (December 2026):** Interim architectural revisions consolidated into `v2.1` (see Appendix A).
+- **v1.8 (2026-12-11):** Renamed from *Lattice* to *UPAS*; updated domain-separation tags to `upas-anchor/v1` and `upas/v1`; added end-to-end flow, passkey-bound DBSC registration rules, revocation epochs/freshness, status note, and open problems.
+- **v1.7 (2026-12-08):** Initial public version, published under the name *Lattice* (DOI: `10.5281/zenodo.24983020`).
+
+## Citation
+
+For the v2.1 specification blueprint (DOI pending assignment):
+
+```bibtex
+@techreport{gecse2026upas_v2_1,
+  author      = {Gecse, Max},
+  title       = {{UPAS: Unlinkable Personhood \& Authentication Stack, Technical Architecture Specification (Version 2.1)}},
+  institution = {Blackanalytica},
+  year        = {2026},
+  month       = dec,
+  note        = {Open Architectural Blueprint; DOI pending assignment}
+}
